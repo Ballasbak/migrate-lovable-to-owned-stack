@@ -1,0 +1,4 @@
+interface:
+  display_name: "Migrate Lovable to Owned Stack"
+  short_description: "Plan and validate safe Lovable exits"
+  default_prompt: "Use $migrate-lovable-to-owned-stack to audit this Lovable project and produce an evidence-led migration plan without changing production."
